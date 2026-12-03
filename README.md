@@ -4,7 +4,7 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A reader | [Open the directory page](public/index.html) | Explore the handoff from the story to merchandise. |
+| A reader | [View the Seed → Soil → Solana cotton canvas tote](https://potify-project.printify.me/product/32713018) | Open product 32713018 on the POTIFY storefront. |
 | A developer | [Inspect catalogue records](src/directory.json) | Compare the recorded item with the destination. |
 | A contributor | [Explore the project tree](docs/DIRECTORY.md) | Report a wrong destination and the date checked. |
 
@@ -13,6 +13,8 @@
 ## From a line in a book to something you can carry
 
 A book tote is a modest idea and a good test of this directory. Someone who comes from the First Cycle should reach that particular object without guessing among unrelated products. The link is the part this project owns.
+
+On December 3, 2026 the public listing for product 32713018 displayed “Seed → Soil → Solana Cotton Canvas Tote — Plant Graphic Eco Shopper.”
 
 The [two catalogue records](src/directory.json) distinguish the storefront from product 32713018. The [entry page](public/index.html) makes the handoff; the merchant platform owns the product details and checkout. Source can establish which item was selected, not its stock, price, delivery date or any sale.
 
